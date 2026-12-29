@@ -2,7 +2,7 @@
 ![rank](https://make.fun/badge/best-curling-game-20261228-2125/yangjdm/curling-yangjdm/rank.svg)
 ![reward](https://make.fun/badge/best-curling-game-20261228-2125/yangjdm/curling-yangjdm/reward.svg)
 
-https://make.fun/bounty/best-curling-game-20261228-2125
+[Make the best curling game on make.fun](https://make.fun/bounty/best-curling-game-20261228-2125)
 
 # Sheet & Stone — a curling game
 
